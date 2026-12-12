@@ -145,7 +145,7 @@ Search `index.html` for the quoted text to find it.
 | Photo-wall captions and two quotes | `section.is-horizontal-track` | Photos: drop `1`–`10` into `img/event/` (see `img/event/README.txt`) |
 | "Back end / Open source" panel | `section.is-otot-home` | Two short descriptions and arrow links |
 | Rotating quote | `section.rc-statement-2` | Edit the quote list in its inline script |
-| Tech stack (18 cards) | `section.home-helmets#skills` plus `img/stack/*.svg` | Cards come from `tools/cards/genstack.js`: edit the `stacks` list (name, logo file in `tools/cards/logos/`, hover code snippet), run `node tools/cards/genstack.js .` from the project root, then add or remove the matching card blocks in `index.html` |
+| Tech stack (19 cards) | `section.home-helmets#skills` plus `img/stack/*.svg` | Cards come from `tools/cards/genstack.js`: edit the `stacks` list (name, logo file in `tools/cards/logos/`, hover code snippet), run `node tools/cards/genstack.js .` from the project root, then add or remove the matching card blocks in `index.html` |
 | Featured project (HyperDrive) | `section.is-lando-exe#project` | Headline, paragraph, buttons, the 4 images and the sticker in `img/hyperdrive/`. The project URL appears 7 times: replace all of them |
 | Leadership & community | `section.is-home-collabs#leadership` | Paragraph, "view on linkedin" button, the marquee words, `img/rc-together.svg` |
 | Social cards (7) | `section.is-callout-socials` plus `img/social/*.svg` | From `tools/cards/gensocial.js` (icons in `tools/cards/social-dl/`); run `node tools/cards/gensocial.js img/social` |

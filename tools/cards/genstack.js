@@ -153,6 +153,17 @@ college-#   GROUP BY branch;
  CSE    |   120
  ECE    |    85
 (2 rows)` },
+  { slug: 'redis', name: 'Redis', tag: 'cache', logo: ['redis.svg'], file: 'redis-cli', code:
+`127.0.0.1:6379> SET student:42 "Aarav"
+OK
+127.0.0.1:6379> EXPIRE student:42 300
+(integer) 1
+127.0.0.1:6379> GET student:42
+"Aarav"
+127.0.0.1:6379> TTL student:42
+(integer) 297
+127.0.0.1:6379> INCR api:hits
+(integer) 1024` },
   { slug: 'rest-apis', name: 'REST APIs', tag: 'architecture', logo: [null, custom.rest], file: 'GET /api/v1/students/42', code:
 `GET /api/v1/students/42
 Accept: application/json
