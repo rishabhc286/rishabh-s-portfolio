@@ -115,6 +115,7 @@ Every `index.html` change has a `index.html.bak-before-*` backup.
 | Leadership lettering | `img/rc-together.svg` | "Together" in Brush Script as outlines (`opentype.js`), with a left-to-right clip reveal. Replaced Lando's `phrases`/`collabs` Rive |
 | Footer photo | `img/footer/helmet.webp` (alternative: `img/footer/me.webp`) | Cut-out fitted to the original 1439×1177 frame; the `<img>` uses `object-fit: fill`, so keep that aspect |
 | Menu overlay images | `img/menu/1..5.svg` (from `img/menu/make.js`) | One per menu link, shown on hover |
+| Loading-screen progress line | `.rc-progress` under the RC in `.transition-w`; script `#rc-progress` | Fills from loaded files (PerformanceObserver, `EXPECTED=120` requests) plus a slow time-based creep, capped at 98% until the bundle starts the exit (`rc-out` class), then 100%. The CSS shine keeps moving while the main thread is busy building the 3D scene. Raise `EXPECTED` if the page gains many more files |
 | Menu links | inline script marked "menu links: close the menu, then scroll" | The menu stops Lenis until its close animation ends, so the script waits for `[data-nav-m]` to be `display:none` before `lenis.scrollTo`. The current-page link had `pointer-events:none`, which is overridden |
 | Icons and link preview | `img/brand/` | favicon-32, icon-192, webclip-256, og-image.jpg (1200×630). `og:image` is a relative URL: change it to the absolute URL once the site has a domain |
 
