@@ -35,10 +35,10 @@ npm start       # same thing, with caching
 
 ## How the page works
 
-- **Script order** (in `index.html` `<head>`/end of body): `lando.gold-v3.js` (defer), then `transitions-rive-isolate.js`, jQuery 3.5.1 from the Webflow CloudFront CDN, then the Webflow chunks.
-- **Rive** elements are declared in HTML with `data-rive-file` (`btn-ui`, `circuits`, `phrases`, `reef`, `signature`), plus `data-rive-artboard`, `data-rive-state-machine`, `data-rive-fit`, `data-rive-input`, `data-rive-hover`, `data-rive-scrolltrigger*` and `data-btn-rive-*`. The bundle resolves them against the base path `"/rive/"`. `rive.wasm` is still fetched from `unpkg.com`.
+- **Script order** (in `index.html` `<head>`/end of body): `lando.gold-v3.js` (defer), then `transitions-rive-isolate.js`, jQuery 3.5.1 (local copy, `assets/vendor/jquery-3.5.1.min.js`), then the Webflow chunks.
+- **Rive** elements are declared in HTML with `data-rive-file` (`btn-ui`, `circuits`, `phrases`, `reef`, `signature`), plus `data-rive-artboard`, `data-rive-state-machine`, `data-rive-fit`, `data-rive-input`, `data-rive-hover`, `data-rive-scrolltrigger*` and `data-btn-rive-*`. The bundle resolves them against the base path `"/rive/"`. `rive.wasm` is served locally from `assets/vendor/rive.wasm` (the bundle's `f.wasmURL` was patched from its unpkg.com address).
 - **WebGL** mounts on `data-gl="head" | "carousel" | "background"` (and `data-gl-change-track`). Its asset base is `vQ="/gl"` inside `lando.gold-v3.js`. It chooses `webp` textures when the viewport is over 991px wide and `ktx2` otherwise, so **both texture sets must stay in place**. Runtime state is exposed on `window.landoGL`, and the Lenis instance on `window.lenis`.
-- **External dependencies**: everything that used to come from Lando's Webflow CDN (`cdn.prod.website-files.com`) is now copied into `assets/cdn/` and referenced locally from `index.html` and both stylesheets (the Mona Sans font was renamed to `assets/cdn/MonaSans-VariableFont.woff2`, because a comma in its name broke loading). Still remote: jQuery (CloudFront) and `rive.wasm` (unpkg).
+- **External dependencies**: everything that used to come from Lando's Webflow CDN (`cdn.prod.website-files.com`) is now copied into `assets/cdn/` and referenced locally from `index.html` and both stylesheets (the Mona Sans font was renamed to `assets/cdn/MonaSans-VariableFont.woff2`, because a comma in its name broke loading). jQuery and `rive.wasm` are in `assets/vendor/`, so the site makes no requests to outside servers. Both used to come from CloudFront and unpkg, which took 9 to 18 s here and held the loading screen for about 14 s; keep them local.
 
 ## Local patches already applied (see README)
 
