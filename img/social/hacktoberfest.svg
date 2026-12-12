@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" width="400" height="700">
+<rect width="400" height="700" fill="#0F1109"/>
+
+<rect x="32" y="36" width="126.6" height="34" rx="17" fill="rgba(210,255,0,.1)"/><text x="48" y="58.5" font-family="Consolas,'JetBrains Mono',Menlo,monospace" font-size="14" fill="#D2FF00">open source</text>
+<g transform="translate(200 250)">
+  <circle r="118" fill="none" stroke="#D2FF00" stroke-width="2" stroke-dasharray="4 8"/>
+  <circle r="92" fill="#D2FF00"/>
+  <text y="-14" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="30" fill="#16180F">SUPER</text>
+  <text y="20" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="20" fill="#16180F">CONTRIBUTOR</text>
+  <text y="48" text-anchor="middle" font-family="Consolas,'JetBrains Mono',Menlo,monospace" font-size="14" fill="#16180F">git push --pr</text>
+</g>
+<text x="32" y="460" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="50" letter-spacing="-1" fill="#F4F4ED">HACKTOBER</text><text x="32" y="509" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="50" letter-spacing="-1" fill="#F4F4ED">FEST</text>
+<text x="32" y="540" font-family="'Helvetica Neue',Arial,sans-serif" font-size="17" fill="#7E8270">Pull requests and issue fixes</text><text x="32" y="563.8" font-family="'Helvetica Neue',Arial,sans-serif" font-size="17" fill="#7E8270">across open-source projects.</text>
+<text x="32" y="646" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="20" fill="#D2FF00">PULL REQUESTS</text>
+<circle cx="342" cy="640" r="26" fill="#D2FF00"/><path d="M334 648L350 632M337 632H350V645" stroke="#16180F" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

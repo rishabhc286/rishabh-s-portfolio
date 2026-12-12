@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 736 900" width="736" height="900">
+<rect width="736" height="900" fill="#2f3424"/>
+<g fill="none" stroke="#3d4330" stroke-width="2.5"><ellipse cx="552" cy="180" rx="184" ry="101.25"/><ellipse cx="463.68" cy="432.00000000000006" rx="368" ry="202.5"/><ellipse cx="375.36" cy="684" rx="552" ry="303.75"/></g>
+<text x="368" y="298.62" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#dde1d2" opacity="0.6">/home</text>
+<text x="368" y="422.62" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="74" fill="#d4ff00">There’s no place</text><text x="368" y="505.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="74" fill="#d4ff00">like 127.0.0.1</text>
+<text x="368" y="618.38" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="26" fill="#dde1d2" opacity="0.75">GET / 200 OK</text>
+</svg>

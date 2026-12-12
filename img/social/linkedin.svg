@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" width="400" height="700">
+<rect width="400" height="700" fill="#F4F4ED"/>
+
+<g transform="translate(32 36) scale(2.4)"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="#0A66C2"/></g>
+<rect x="228" y="44" width="135.2" height="34" rx="17" fill="rgba(22,24,15,.07)"/><text x="244" y="66.5" font-family="Consolas,'JetBrains Mono',Menlo,monospace" font-size="14" fill="#16180F">/rishabhc286</text>
+<text x="32" y="270" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="44" letter-spacing="-1" fill="#16180F">RISHABH</text><text x="32" y="313.12" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="44" letter-spacing="-1" fill="#16180F">CHAUDHARY</text>
+<text x="32" y="345" font-family="'Helvetica Neue',Arial,sans-serif" font-size="18" fill="#3A3E2E">Java Backend Developer</text><text x="32" y="370.2" font-family="'Helvetica Neue',Arial,sans-serif" font-size="18" fill="#3A3E2E">CSE @ GLA University</text>
+<rect x="32" y="430" width="336" height="120" rx="20" fill="#16180F"/>
+<text x="56" y="474" font-family="'Helvetica Neue',Arial,sans-serif" font-size="17" fill="#D2FF00">Lead Organizer (President)</text>
+<text x="56" y="506" font-family="'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#F4F4ED">GDG On Campus GLA University</text>
+<text x="32" y="646" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="20" fill="#16180F">LINKEDIN</text>
+<circle cx="342" cy="640" r="26" fill="#16180F"/><path d="M334 648L350 632M337 632H350V645" stroke="#D2FF00" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

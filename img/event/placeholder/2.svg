@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1444" width="1440" height="1444">
+<rect width="1440" height="1444" fill="#2f3424"/>
+<g fill="none" stroke="#3d4330" stroke-width="3"><ellipse cx="1152" cy="216.6" rx="288" ry="144.4"/><ellipse cx="1008.0000000000001" cy="649.8" rx="648" ry="324.90000000000003"/><ellipse cx="864.0000000000001" cy="1083" rx="1007.9999999999999" ry="505.4"/></g>
+<text x="720" y="533.5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="52" fill="#dde1d2" opacity="0.6">IMG_02.jpg</text>
+<text x="720" y="753.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="150" fill="#d4ff00">404</text>
+<text x="720" y="955.5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="56" fill="#dde1d2" opacity="0.75">photo not found</text>
+</svg>

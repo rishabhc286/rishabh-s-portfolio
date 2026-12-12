@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1801" width="1440" height="1801">
+<rect width="1440" height="1801" fill="#2f3424"/>
+<g fill="none" stroke="#3d4330" stroke-width="3"><ellipse cx="1152" cy="270.15" rx="288" ry="180.10000000000002"/><ellipse cx="1008.0000000000001" cy="810.4499999999999" rx="648" ry="405.225"/><ellipse cx="864.0000000000001" cy="1350.75" rx="1007.9999999999999" ry="630.3499999999999"/></g>
+<text x="720" y="631" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="52" fill="#dde1d2" opacity="0.6">IMG_06.jpg</text>
+<text x="720" y="851" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="150" fill="#d4ff00">Still</text><text x="720" y="1013" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="150" fill="#d4ff00">compiling…</text>
+<text x="720" y="1215" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="56" fill="#dde1d2" opacity="0.75">please wait</text>
+</svg>

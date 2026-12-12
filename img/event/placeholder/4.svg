@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1371" width="1440" height="1371">
+<rect width="1440" height="1371" fill="#2f3424"/>
+<g fill="none" stroke="#3d4330" stroke-width="3"><ellipse cx="1152" cy="205.65" rx="288" ry="137.1"/><ellipse cx="1008.0000000000001" cy="616.9499999999999" rx="648" ry="308.475"/><ellipse cx="864.0000000000001" cy="1028.25" rx="1007.9999999999999" ry="479.84999999999997"/></g>
+<text x="720" y="416" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="52" fill="#dde1d2" opacity="0.6">IMG_04.jpg</text>
+<text x="720" y="636" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="150" fill="#d4ff00">git add</text><text x="720" y="798" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="150" fill="#d4ff00">photo.jpg</text>
+<text x="720" y="1000" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="56" fill="#dde1d2" opacity="0.75">forgot to commit</text>
+</svg>

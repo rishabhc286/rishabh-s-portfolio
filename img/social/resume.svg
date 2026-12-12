@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" width="400" height="700">
+<rect width="400" height="700" fill="#D2FF00"/>
+
+<rect x="32" y="36" width="135.2" height="34" rx="17" fill="rgba(22,24,15,.1)"/><text x="48" y="58.5" font-family="Consolas,'JetBrains Mono',Menlo,monospace" font-size="14" fill="#16180F">open to work</text>
+<text x="32" y="300" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="50" letter-spacing="-1" fill="#16180F">LET’S</text><text x="32" y="349" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="50" letter-spacing="-1" fill="#16180F">BUILD</text><text x="32" y="398" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="50" letter-spacing="-1" fill="#16180F">SOMETHING.</text>
+<text x="32" y="500" font-family="'Helvetica Neue',Arial,sans-serif" font-size="18" fill="#16180F">Java Backend Developer roles,</text><text x="32" y="525.2" font-family="'Helvetica Neue',Arial,sans-serif" font-size="18" fill="#16180F">internships and open-source</text><text x="32" y="550.4" font-family="'Helvetica Neue',Arial,sans-serif" font-size="18" fill="#16180F">collaborations.</text>
+<line x1="32" x2="368" y1="590" y2="590" stroke="#16180F" stroke-opacity=".25"/>
+<text x="32" y="646" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="20" fill="#16180F">RESUME</text>
+<circle cx="342" cy="640" r="26" fill="#16180F"/><path d="M334 648L350 632M337 632H350V645" stroke="#D2FF00" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+*.bak
+*.bak2
+*.bak3
+.claude/settings.local.json
+
+# local backups and scratch
+*.bak-*
+*.bak-before-*
+t-before.html
+gl/textures/*-lando-original/
+tools/helmet/map.bin
+.idea/
