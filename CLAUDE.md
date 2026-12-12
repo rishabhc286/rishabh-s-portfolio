@@ -55,7 +55,7 @@ npm start       # same thing, with caching
 - Because of `--single`, **any missing asset returns `index.html` with status 200** instead of a 404. A broken `.riv`/`.glb`/`.ktx2` path then shows up as a parse or decode error, not a 404. Check the Network tab for unexpected `text/html` responses.
 - The JS bundles are minified and use mangled names (`vQ`, `H$`, `lr`, …), which change between bundle versions. Find things by searching for string literals (URLs, file names, `data-*` attribute names), not identifiers.
 - Edit the bundles with small, exact string replacements. Never reformat or prettify them in place. README notes that `*.bak*` backups are gitignored, so making a backup before patching is the established habit.
-- The folder is not a git repo. `.idea/` is JetBrains project metadata.
+- The folder is a git repo, pushed to public GitHub (see "How to update content later" › Git). `.idea/` is JetBrains project metadata and is gitignored.
 
 ## Portfolio customisation: hero head and helmet
 
@@ -119,3 +119,70 @@ Every `index.html` change has a `index.html.bak-before-*` backup.
 | Icons and link preview | `img/brand/` | favicon-32, icon-192, webclip-256, og-image.jpg (1200×630). `og:image` is a relative URL: change it to the absolute URL once the site has a domain |
 
 Background removal for cut-outs uses `Xenova/modnet` through `@huggingface/transformers`, in the same way as the depth model.
+
+## How to update content later (resume, text, links, photos)
+
+All page text lives in `index.html` (one long line, so search for the exact words rather than scrolling). After any change, check it at `npm run dev`, then save it to GitHub (see "Git" below).
+
+### Resume (the PDF)
+
+- **The file:** `resume.pdf` in the project root. **All 6 resume buttons and links** (the top-right "Resume" button, the menu, the socials section and the footer) point to `/resume.pdf`, so **replacing this one file updates them all**. Keep the name exactly `resume.pdf` (lowercase), or else change every `href="/resume.pdf"` in `index.html`.
+- **Steps:** copy the new PDF over `resume.pdf`, refresh the browser with Ctrl+Shift+R (browsers cache PDFs), click a Resume link to check it, then commit and push.
+- The repo is **public**, so anything in the PDF (phone number, email) is public too. Git history keeps old versions even after you replace the file.
+- **If the resume content changed** (new job, project, skill or role), the page text does not update by itself. Update the matching places from the table below.
+
+### Where each piece of text lives
+
+Search `index.html` for the quoted text to find it.
+
+| What | Section in `index.html` | Notes |
+|---|---|---|
+| Name, title in browser tab, search/share text | `<title>`, `meta name="description"`, `og:title`, `og:description`, `twitter:description` in `<head>` | Keep the description under about 160 characters |
+| Link-preview image | `img/brand/og-image.jpg` (1200×630) | Regenerate if your title changes; `og:image` should become an absolute URL once deployed |
+| Hero "Currently" card | `section.home-hero`: "GDG", "president", "java backend developer" | Current role; appears twice (desktop and mobile) |
+| Marquee "CODE IS MY RACETRACK…" | `TEXT_TOP` / `TEXT_BOTTOM` in `js/lando.gold-v3.js` | Not in the HTML. Back up the bundle, then do an exact text replace |
+| Big statement "Building clean backends…" | first `div.impact-content-w.is-home` | `<strong>` words show in lime serif |
+| Photo-wall captions and two quotes | `section.is-horizontal-track` | Photos: drop `1`–`10` into `img/event/` (see `img/event/README.txt`) |
+| "Back end / Open source" panel | `section.is-otot-home` | Two short descriptions and arrow links |
+| Rotating quote | `section.rc-statement-2` | Edit the quote list in its inline script |
+| Tech stack (18 cards) | `section.home-helmets#skills` plus `img/stack/*.svg` | Cards come from `tools/cards/genstack.js`: edit the `stacks` list (name, logo file in `tools/cards/logos/`, hover code snippet), run `node tools/cards/genstack.js .` from the project root, then add or remove the matching card blocks in `index.html` |
+| Featured project (HyperDrive) | `section.is-lando-exe#project` | Headline, paragraph, buttons, the 4 images and the sticker in `img/hyperdrive/`. The project URL appears 7 times: replace all of them |
+| Leadership & community | `section.is-home-collabs#leadership` | Paragraph, "view on linkedin" button, the marquee words, `img/rc-together.svg` |
+| Social cards (7) | `section.is-callout-socials` plus `img/social/*.svg` | From `tools/cards/gensocial.js` (icons in `tools/cards/social-dl/`); run `node tools/cards/gensocial.js img/social` |
+| Footer | `section.is-footer#contact` | "Always building, always learning", links, skills marquee, `img/footer/helmet.webp` |
+| Menu overlay | `div.nav-menu-w` (before `<main>`) | Links, social links, cards in `img/menu/` (`img/menu/make.js`) |
+
+### Personal links (search and replace all copies)
+
+| Link | Copies in `index.html` |
+|---|---|
+| `mailto:chaudharyrishabh008@gmail.com` | 5 |
+| `linkedin.com/in/rishabhc286` | 6 |
+| `github.com/rishabhc286` | 8 |
+| `hyperdriveweb.vercel.app` | 7 |
+
+Use a global find-and-replace so no copy is missed, then recount (for example `grep -o "github.com/rishabhc286" index.html | wc -l`).
+
+### Photos
+
+| Spot | File(s) |
+|---|---|
+| Hero 3D head | `gl/textures/head/webp/*`, rebuilt with `tools/hero-head/` (see "Hero head" above) |
+| Photo wall | `img/event/1..10.(jpg|png|webp)` |
+| Helmet and face pair | `img/otot/helmet.webp`, `img/otot/head.webp` (transparent cut-outs, 1440:3425 crop) |
+| Footer | `img/footer/helmet.webp` (or `me.webp`), 1439×1177, transparent |
+| Icons | `img/brand/` |
+
+For cut-outs, remove the background (the `Xenova/modnet` model was used before), then crop to the sizes above, so layouts keep their shape.
+
+### Git
+
+The project is a git repo pushed to **public** GitHub: `https://github.com/rishabhc286/rishabh-s-portfolio` (branch `main`).
+
+```bash
+git add -A
+git commit -m "Update resume"
+git push
+```
+
+`.gitignore` keeps backups (`*.bak-*`), `t-before.html`, `gl/textures/*-lando-original/`, `tools/helmet/map.bin`, `node_modules/` and `.idea/` out of the repo. Keep making `*.bak-before-*` backups before big edits; they stay local.
